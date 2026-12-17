@@ -1,0 +1,234 @@
+{
+  "kind": "VIP_acceptance_case_mapping_with_separate_CMN_results",
+  "unit_module": "tb/test_gap_repairs.py",
+  "wire_module": "tb/test_gap_wire.py",
+  "groups": [
+    {
+      "id": "VIP-01",
+      "description": "MemAttr、SrcType/LDID",
+      "hnf_cases": [
+        "F01",
+        "F02",
+        "F03",
+        "F13",
+        "F14",
+        "F15",
+        "F17",
+        "F18",
+        "F19",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F28",
+        "smoke_readnosnp"
+      ],
+      "wire_tests": [
+        "ChiGapMemAttrWeoeWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-MEMATTR"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-02",
+      "description": "WriteEvictOrEvict 双完成分支",
+      "hnf_cases": [
+        "F09"
+      ],
+      "wire_tests": [
+        "ChiGapMemAttrWeoeWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-WEOE"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-03",
+      "description": "NS cache/memory/sequence/DataPull 隔离",
+      "hnf_cases": [
+        "F13"
+      ],
+      "wire_tests": [
+        "ChiGapSnoopDelayNsWireTest",
+        "ChiGapSnHoldNsWireTest",
+        "ChiGapNsSequencesPullWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-NS-MPAM",
+          "CMN-GAP-NS-DATAPULL"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-04",
+      "description": "普通写 CCID/DataID/BE/lane",
+      "hnf_cases": [
+        "F13"
+      ],
+      "wire_tests": [
+        "ChiGapCcidMatrixWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-CCID"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-05",
+      "description": "Snoop 状态及响应编码",
+      "hnf_cases": [
+        "F05",
+        "F11"
+      ],
+      "wire_tests": [
+        "ChiGapSnoopDelayNsWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-SNOOP-CLEAN",
+          "CMN-GAP-SNOOP-DIRTY"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-06",
+      "description": "普通 snoop 默认 MPAM 检查",
+      "hnf_cases": [
+        "F13"
+      ],
+      "wire_tests": [],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-NS-MPAM"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-07",
+      "description": "逐 item 写数据/CompAck gate",
+      "hnf_cases": [
+        "F14",
+        "F19"
+      ],
+      "wire_tests": [
+        "ChiGapTransactionGatesWireTest",
+        "ChiGapRnResetWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-WRITE-GATES",
+          "CMN-GAP-ACK-GATE"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-08",
+      "description": "SN 持有/释放与 Retry/PCrdGrant",
+      "hnf_cases": [
+        "F14",
+        "F22",
+        "F23",
+        "F24",
+        "F25"
+      ],
+      "wire_tests": [
+        "ChiGapSnHoldNsWireTest",
+        "ChiGapSnRetryWireTest",
+        "ChiGapSnHoldCapacityWireTest",
+        "ChiGapSnResetWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-SN-HOLD",
+          "CMN-GAP-SN-RETRY"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-09",
+      "description": "独立 snoop 响应延迟",
+      "hnf_cases": [
+        "F15",
+        "F18"
+      ],
+      "wire_tests": [
+        "ChiGapSnoopDelayNsWireTest",
+        "ChiGapRnResetWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-SNP-DELAY-CLEAN",
+          "CMN-GAP-SNP-DELAY-DIRTY"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    },
+    {
+      "id": "VIP-10",
+      "description": "分通道 credit 返回延迟",
+      "hnf_cases": [
+        "F20",
+        "F21"
+      ],
+      "wire_tests": [
+        "ChiGapRnCreditWireTest",
+        "ChiGapSnCreditWireTest"
+      ],
+      "unit_tests_required": true,
+      "dut_acceptance": "NOT_RUN",
+      "cmn_acceptance": {
+        "status": "PASS",
+        "cases": [
+          "CMN-GAP-CREDIT-128",
+          "CMN-GAP-CREDIT-1024"
+        ],
+        "evidence": "/nfs/home/majunhong/project/chi_pyVIP/cmn_hnf_diff/coverage/GAP_CASE_LIST.json"
+      }
+    }
+  ],
+  "dut_acceptance_scope": "hnf_ut F01-F29; separate from cmn_acceptance below"
+}

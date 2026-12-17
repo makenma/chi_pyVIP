@@ -1,0 +1,44 @@
+# Python and test runners
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+.venv/
+
+# Simulation runs and generated builds
+build/
+work/
+work[0-9]*/
+sim_build/
+obj_dir/
+AN.DB/
+csrc/
+csrc_*/
+simv
+simv_*
+*.daidir/
+*.vdb/
+*.vdb.bak/
+DVEfiles/
+verdiLog/
+ucli.key
+vc_hdrs.h
+novas.*
+
+# Logs, cocotb results and waveforms.
+*.log
+*.log.*
+results.xml
+*.results.xml
+*.vcd
+*.vcd.gz
+*.fst
+*.fsdb
+*.vpd
+*.wlf
+*.shm/
+
+# Local HNF integration environments
+/cmn_hnf_diff/
+/differential/

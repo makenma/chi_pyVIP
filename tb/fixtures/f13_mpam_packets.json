@@ -1,0 +1,21 @@
+{
+  "source": "hnf_ut/pyuvm_env/audit/probe_vip_gaps.py, original F13 captured SNP payloads",
+  "packets": [
+    {
+      "cycle": 28998,
+      "uid": "HN2-to-RN8-snoop0-generation0",
+      "ns": 1,
+      "mpam": 0,
+      "checker_errors": 0,
+      "payload": "0000000000000000000000000000000000000000000000000000000000000000000000000001008003800000003401c000000000020"
+    },
+    {
+      "cycle": 41590,
+      "uid": "HN2-to-RN4-snoop0-generation1",
+      "ns": 1,
+      "mpam": 0,
+      "checker_errors": 0,
+      "payload": "0000000000000000000000000000000000000000000000000000000000000000000000000000800003400000003441c000000000020"
+    }
+  ]
+}

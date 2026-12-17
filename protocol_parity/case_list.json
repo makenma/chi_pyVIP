@@ -1,0 +1,830 @@
+{
+  "scope": "E.b selected repair acceptance",
+  "original_reported_misses": 24,
+  "corrected_real_misses": 23,
+  "audit_correction": "PL-14 / E.b 9.5",
+  "closure_counts": {
+    "BOUNDARY_OR_CONTROL_PASS": 27,
+    "MISS_FIXED": 23,
+    "AUDIT_REVISION_CORRECTION": 1,
+    "FALSE_POSITIVE_FIXED": 2
+  },
+  "vcs_tests": 53,
+  "independent_tests": 37,
+  "host_counts": {
+    "MISSED": 0,
+    "FALSE_POSITIVE": 0,
+    "DETECTED": 27,
+    "ACCEPTED_LEGAL": 11
+  },
+  "vendor_runtime": "NOT_RUN",
+  "paired_vendor_passes": 0,
+  "cases": [
+    {
+      "id": "WL-00",
+      "title": "legal",
+      "vendor_catalog_lines": [
+        262,
+        269,
+        342
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "ACCEPTED_LEGAL",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-00.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-01",
+      "title": "same_cycle_credit",
+      "vendor_catalog_lines": [
+        263
+      ],
+      "expected_legal": false,
+      "expected_rule": "L1_CREDIT",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-01.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-02",
+      "title": "rx_no_credit",
+      "vendor_catalog_lines": [
+        262
+      ],
+      "expected_legal": false,
+      "expected_rule": "L1_CREDIT",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-02.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-03",
+      "title": "before_ack",
+      "vendor_catalog_lines": [
+        342
+      ],
+      "expected_legal": false,
+      "expected_rule": "L3_STATE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-03.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-04",
+      "title": "during_reset",
+      "vendor_catalog_lines": [
+        358
+      ],
+      "expected_legal": false,
+      "expected_rule": "L4_RESET",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-04.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-05",
+      "title": "unknown_payload",
+      "vendor_catalog_lines": [
+        363
+      ],
+      "expected_legal": false,
+      "expected_rule": "L5_UNKNOWN",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-05.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-06",
+      "title": "credit_overflow",
+      "vendor_catalog_lines": [
+        345
+      ],
+      "expected_legal": false,
+      "expected_rule": "L6_CREDIT_RANGE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-06.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-07",
+      "title": "no_pend",
+      "vendor_catalog_lines": [
+        269
+      ],
+      "expected_legal": false,
+      "expected_rule": "L2_PEND",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-07.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-08",
+      "title": "tx_no_credit",
+      "vendor_catalog_lines": [
+        262
+      ],
+      "expected_legal": false,
+      "expected_rule": "L1_CREDIT",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-08.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-09",
+      "title": "activate_credit",
+      "vendor_catalog_lines": [
+        263,
+        342
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-09.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-10",
+      "title": "deactivate_flit",
+      "vendor_catalog_lines": [
+        342
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-10.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-11",
+      "title": "credit_maximum",
+      "vendor_catalog_lines": [
+        345
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-11.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-12",
+      "title": "reset_credit",
+      "vendor_catalog_lines": [
+        358
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-12.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-13",
+      "title": "simultaneous_return",
+      "vendor_catalog_lines": [
+        263
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-13.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "WL-14",
+      "title": "unknown_payload_z",
+      "vendor_catalog_lines": [
+        363
+      ],
+      "expected_legal": false,
+      "expected_rule": "L5_UNKNOWN",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/link/WL-14.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "CTRL-01",
+      "title": "合法读数据序列",
+      "vendor_catalog_lines": [
+        28
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "ACCEPTED_LEGAL",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/CTRL-01.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "CTRL-02",
+      "title": "重复读DataID应被捕获",
+      "vendor_catalog_lines": [
+        7
+      ],
+      "expected_legal": false,
+      "expected_rule": "R3",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/CTRL-02.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "CTRL-03",
+      "title": "写数据错误DBID应被捕获",
+      "vendor_catalog_lines": [
+        16,
+        19
+      ],
+      "expected_legal": false,
+      "expected_rule": "R2",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/CTRL-03.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "CTRL-04",
+      "title": "失效snoop保留Unique应被捕获",
+      "vendor_catalog_lines": [
+        111
+      ],
+      "expected_legal": false,
+      "expected_rule": "R4",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/CTRL-04.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "CTRL-05",
+      "title": "CompAck错误身份应被捕获",
+      "vendor_catalog_lines": [
+        72
+      ],
+      "expected_legal": false,
+      "expected_rule": "R5",
+      "historical_observation": "DETECTED",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/CTRL-05.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-01",
+      "title": "写数据奇校验翻转",
+      "vendor_catalog_lines": [
+        14
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DATACHECK",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-01.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-02",
+      "title": "读数据奇校验翻转",
+      "vendor_catalog_lines": [
+        36
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DATACHECK",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-02.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-03",
+      "title": "snoop数据奇校验翻转",
+      "vendor_catalog_lines": [
+        80
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DATACHECK",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-03.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-04",
+      "title": "写数据CCID与请求Addr[5:4]不符",
+      "vendor_catalog_lines": [
+        37
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_CCID",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-04.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-05",
+      "title": "ReadUnique错误授予SharedClean",
+      "vendor_catalog_lines": [
+        157
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESP",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-05.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-06",
+      "title": "非Exclusive读收到EXOK",
+      "vendor_catalog_lines": [
+        33
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESPERR",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-06.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-07",
+      "title": "同一数据消息两拍Resp不一致",
+      "vendor_catalog_lines": [
+        39
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESP",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-07.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-08",
+      "title": "写BE越出Size定义的有效窗口",
+      "vendor_catalog_lines": [
+        18
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_BE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-08.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-09",
+      "title": "WriteNoSnp错误使用CopyBackWrData",
+      "vendor_catalog_lines": [
+        12,
+        94
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_MESSAGE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-09.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-10",
+      "title": "ReadNoSnp收到额外独立Comp后仍收CompData",
+      "vendor_catalog_lines": [
+        31,
+        30
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_MESSAGE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-10.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-11",
+      "title": "同一写请求重复DBIDResp",
+      "vendor_catalog_lines": [
+        30,
+        32
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_MESSAGE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-11.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-12",
+      "title": "AtomicStore非法64B操作数Size",
+      "vendor_catalog_lines": [
+        315
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_REQ",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-12.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-13",
+      "title": "Device与Cacheable同时置位",
+      "vendor_catalog_lines": [
+        326
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_REQ",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-13.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-14",
+      "title": "E.b允许无有效BE的数据块携带任意Poison",
+      "vendor_catalog_lines": [
+        81
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "MISSED",
+      "closure": "AUDIT_REVISION_CORRECTION",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-14.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-15",
+      "title": "DCT发给HN与请求RN的数据不一致",
+      "vendor_catalog_lines": [
+        133
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DCT_DATA",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-15.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-16",
+      "title": "256-bit DCT额外DataID=1",
+      "vendor_catalog_lines": [
+        9,
+        129
+      ],
+      "expected_legal": false,
+      "expected_rule": "R4",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-16.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-17",
+      "title": "合法SnpRespData DERR被拒绝",
+      "vendor_catalog_lines": [
+        104
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "FALSE_POSITIVE",
+      "closure": "FALSE_POSITIVE_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-17.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-18",
+      "title": "合法SnpResp I+NDERR被拒绝",
+      "vendor_catalog_lines": [
+        104
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "FALSE_POSITIVE",
+      "closure": "FALSE_POSITIVE_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-18.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-19",
+      "title": "读数据CCID与请求Addr[5:4]不符",
+      "vendor_catalog_lines": [
+        37
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_CCID",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-19.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-20",
+      "title": "SnpResp与SnpRespData双重回复",
+      "vendor_catalog_lines": [
+        99,
+        95
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_MESSAGE",
+      "historical_observation": "MISSED",
+      "closure": "MISS_FIXED",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-20.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-21",
+      "title": "合法读数据OK/DERR混合",
+      "vendor_catalog_lines": [
+        39
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-21.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-22",
+      "title": "NDERR必须覆盖同一消息全部数据拍",
+      "vendor_catalog_lines": [
+        39
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESPERR",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-22.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-23",
+      "title": "全NDERR读允许返回I状态并正常完成",
+      "vendor_catalog_lines": [
+        157
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-23.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-24",
+      "title": "SnpResp不得返回EXOK",
+      "vendor_catalog_lines": [
+        104
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESPERR",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-24.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-25",
+      "title": "SnpRespData不得返回NDERR",
+      "vendor_catalog_lines": [
+        104
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_RESPERR",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-25.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-26",
+      "title": "Forwarding两路允许只有一路DERR",
+      "vendor_catalog_lines": [
+        125
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-26.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-27",
+      "title": "合法8B写BE窗口及完整DAT奇校验",
+      "vendor_catalog_lines": [
+        18,
+        14
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-27.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-28",
+      "title": "NOT_SUPPORTED配置忽略DataCheck",
+      "vendor_catalog_lines": [
+        14
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-28.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-29",
+      "title": "Poison不能关闭已启用的DataCheck检查",
+      "vendor_catalog_lines": [
+        14
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DATACHECK",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-29.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-30",
+      "title": "DCT直达先于HN回传且数据相同",
+      "vendor_catalog_lines": [
+        133
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-30.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-31",
+      "title": "DCT直达先到仍须比较HN回传数据",
+      "vendor_catalog_lines": [
+        133
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_DCT_DATA",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-31.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-32",
+      "title": "AtomicCompare按半Size对齐且CCID非零合法",
+      "vendor_catalog_lines": [
+        315,
+        37
+      ],
+      "expected_legal": true,
+      "expected_rule": null,
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-32.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    },
+    {
+      "id": "PL-33",
+      "title": "AtomicCompare未按操作数对齐非法",
+      "vendor_catalog_lines": [
+        315
+      ],
+      "expected_legal": false,
+      "expected_rule": "P_REQ",
+      "historical_observation": "NOT_RUN",
+      "closure": "BOUNDARY_OR_CONTROL_PASS",
+      "status": "PASS",
+      "evidence": "/nfs/home/majunhong/project/chi_pyVIP/protocol_parity/work/fix_20261105/reverse_final/pl/PL-33.json",
+      "vendor_runtime": "NOT_RUN",
+      "comparison": "NOT_RUN"
+    }
+  ]
+}
